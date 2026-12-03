@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f4f6f8; color: #1d2733; }
+main { max-width: 440px; margin: 40px auto; padding: 24px; background: #fff; border-radius: 10px; box-shadow: 0 1px 4px rgba(0,0,0,.1); }
+h1 { margin: 0; font-size: 1.5rem; }
+.subtitle { color: #5b6773; margin: 4px 0 20px; }
+label { display: block; margin-bottom: 14px; font-weight: 600; font-size: .9rem; }
+input { display: block; width: 100%; margin-top: 4px; padding: 8px; font: inherit; border: 1px solid #c3ccd5; border-radius: 6px; }
+.actions { display: flex; gap: 8px; }
+button { padding: 9px 18px; font: inherit; font-weight: 600; color: #fff; background: #2457d6; border: 0; border-radius: 6px; cursor: pointer; }
+button:disabled { opacity: .6; cursor: default; }
+button.secondary { background: #fff; color: #b3261e; border: 1px solid #b3261e; }
+.errors { color: #b3261e; margin: 0 0 12px; padding-left: 18px; font-size: .9rem; }
+.loading { color: #5b6773; }
+.card { margin-top: 20px; padding: 16px; border-radius: 8px; background: #eef1f4; }
+.card h2 { margin: 0 0 4px; font-size: 1.15rem; }
+.card p { margin: 4px 0; }
+.card .price { font-size: 1.6rem; font-weight: 700; }
+.card.success { background: #e8f5ec; }
+.card.error { background: #fdeceb; color: #8a1c14; }

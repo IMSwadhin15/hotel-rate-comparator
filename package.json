@@ -1,0 +1,20 @@
+{
+  "name": "hotel-rate-comparator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hotel Rate Comparator using Temporal Workflows",
+  "workspaces": ["backend", "frontend"],
+  "engines": { "node": ">=20.3" },
+  "scripts": {
+    "temporal": "temporal server start-dev",
+    "dev:backend": "npm run dev -w backend",
+    "dev:worker": "npm run worker -w backend",
+    "dev:frontend": "npm run dev -w frontend",
+    "dev:all": "concurrently -k -n temporal,backend,worker,frontend -c gray,blue,green,magenta \"npm run temporal\" \"npm run dev:backend\" \"npm run dev:worker\" \"npm run dev:frontend\"",
+    "test": "npm run test -w backend && npm run test -w frontend",
+    "typecheck": "npm run typecheck -w backend && npm run typecheck -w frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}
